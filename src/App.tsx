@@ -12,7 +12,7 @@ import './index.css';
 
 const PAGE_W = 1100;
 const PAGE_H = 2760;
-const EYE_SCALE = 1.2;
+const EYE_SCALE = 1.45;
 const ROBOT_SIZE = 74;
 const REVERSE_COLOR = '#10B981';
 

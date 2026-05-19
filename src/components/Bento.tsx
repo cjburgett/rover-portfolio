@@ -47,7 +47,7 @@ export function HeroCard() {
           Burgett<span style={{ color: 'var(--muted)' }}>.</span>
         </h1>
         <p className="mt-5 text-base max-w-[28ch]" style={{ color: '#3A3A40' }}>
-          Software engineer & ML researcher building intelligent systems. Currently shipping AI agents at{' '}
+          Software engineer building full-stack systems and ML models. Currently at{' '}
           <span className="underline decoration-2 underline-offset-4 decoration-[#09090B]">Workday</span>{' '}
           and pursuing an ML Masters at Georgia Tech.
         </p>
@@ -169,10 +169,10 @@ export function NowCard() {
     <div className="surface p-6 flex flex-col gap-3" style={{ height: '100%', width: '100%' }}>
       <Eyebrow>Now</Eyebrow>
       <div className="font-mono text-[12px] space-y-1.5" style={{ color: '#1F1F23' }}>
-        <div className="flex justify-between gap-4"><span>Studying</span><span style={{ color: 'var(--muted)' }}>ML Theory, Georgia Tech</span></div>
-        <div className="flex justify-between gap-4"><span>Reading</span><span style={{ color: 'var(--muted)' }}>Attention Is All You Need</span></div>
-        <div className="flex justify-between gap-4"><span>Watching</span><span style={{ color: 'var(--muted)' }}>Severance S2</span></div>
-        <div className="flex justify-between gap-4"><span>Drinking</span><span style={{ color: 'var(--muted)' }}>Cold brew</span></div>
+        <div className="flex justify-between gap-4"><span>Studying</span><span style={{ color: 'var(--muted)' }}>ML</span></div>
+        <div className="flex justify-between gap-4"><span>Reading</span><span style={{ color: 'var(--muted)' }}>Red Rising</span></div>
+        <div className="flex justify-between gap-4"><span>Watching</span><span style={{ color: 'var(--muted)' }}>One Piece</span></div>
+        <div className="flex justify-between gap-4"><span>Cheering</span><span style={{ color: 'var(--muted)' }}>Atlanta Braves</span></div>
       </div>
     </div>
   );
